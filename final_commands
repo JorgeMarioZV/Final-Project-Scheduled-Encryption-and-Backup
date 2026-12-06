@@ -1,0 +1,31 @@
+# Final Manual Commands
+
+
+# [TASK 15]
+# Make backup.sh executable
+chmod u+x backup.sh
+ls -l backup.sh
+touch backup-permissions
+
+# [TASK 16]
+# Test backup.sh
+wget https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-LX0117EN-SkillsNetwork/labs/Final%20Project/important-documents.zip
+unzip -DDo important-documents.zip
+touch important-documents/* # Update the file's last-modified date to now:
+./backup.sh important-documents . # Testing
+ls -l
+touch backup-file-check
+
+# [TASK 17]
+# Schedule script for execution every 24h in Crontab 
+sudo cp backup.sh /usr/local/bin/
+ls -l /usr/local/bin/backup.sh
+touch backup-script-copy
+crontab -e
+    */1 * * * * sudo /usr/local/bin/backup.sh /home/project/important-documents /home/project
+sudo service cron start
+sudo service cron stop
+crontab -e
+    */1 */24 * * * sudo /usr/local/bin/backup.sh /home/project/important-documents /home/project
+crontab -l
+touch crontab-schedule

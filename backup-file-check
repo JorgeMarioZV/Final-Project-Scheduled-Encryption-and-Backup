@@ -1,0 +1,14 @@
+theia@theia-jorgemariozv:/home/project$ ls -l
+total 64
+-rw-r--r-- 1 root  users 4423 Dec  6 15:56 backup-1796590561.tar.gz
+-rw-r--r-- 1 root  users 4423 Dec  6 15:57 backup-1796590621.tar.gz
+-rw-r--r-- 1 root  users 4423 Dec  6 15:58 backup-1796590681.tar.gz
+-rw-r--r-- 1 theia users 1469 Dec  6 15:54 backup-file-check
+-rw-r--r-- 1 theia users  172 Dec  6 15:54 backup-permissions
+-rw-r--r-- 1 theia users  210 Dec  6 15:54 backup-script-copy
+-rwxr--r-- 1 theia users 1556 Dec  6 15:54 backup.sh
+drwxr-sr-x 4 theia users 4096 Dec  6 15:44 backup_script
+-rw-r--r-- 1 theia users 1030 Dec  6 15:54 crontab-schedule
+-rw-r--r-- 1 theia users  757 Dec  6 15:54 final_commands
+drwxr-sr-x 2 theia users 4096 Dec  6 15:58 important-documents
+-rw-r--r-- 1 theia users 4995 Dec  6 15:54 important-documents.zip

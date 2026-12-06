@@ -1,0 +1,3 @@
+theia@theia-jorgemariozv:/home/project$ chmod u+x backup.sh 
+theia@theia-jorgemariozv:/home/project$ ls -l backup.sh 
+-rwxr--r-- 1 theia users 1556 Dec  6 15:05 backup.sh
